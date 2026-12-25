@@ -1,0 +1,40 @@
+name: Update CP Stats
+
+on:
+  schedule:
+    - cron: '30 1 * * *'   # daily, 07:30 in Dhaka
+  workflow_dispatch:       # lets you run it manually
+  push:                    # re-test whenever the script or this file changes
+    paths:
+      - 'scripts/update_stats.py'
+      - '.github/workflows/update-stats.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-stats-${{ github.ref }}
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/checkout@v6
+        with:
+          repository: rif-x43/Competitive-Programming-Solutions
+          path: .cp-solutions
+          persist-credentials: false
+
+      - run: python3 scripts/update_stats.py .cp-solutions
+
+      - name: Commit if a number changed
+        run: |
+          git add assets
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update CP stats'
+          git pull --rebase
+          git push
