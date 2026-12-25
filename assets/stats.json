@@ -1,24 +1,24 @@
 {
   "codeforces": {
-    "solved": 263,
-    "source": "saved",
+    "solved": 270,
+    "source": "api",
     "max_rating": 1246,
     "max_rank": "Pupil"
   },
   "leetcode": {
     "solved": 1,
-    "source": "saved"
+    "source": "api"
   },
   "atcoder": {
     "solved": 10,
-    "source": "saved"
+    "source": "api"
   },
   "cses": {
-    "solved": 33,
-    "source": "saved"
+    "solved": 40,
+    "source": "repo"
   },
   "toph": {
     "solved": 23,
-    "source": "saved"
+    "source": "repo"
   }
 }
