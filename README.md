@@ -36,14 +36,23 @@
 <img src="assets/h-proj.svg" width="100%" alt="Projects"/>
 </picture>
 
-<a href="https://github.com/rif-x43/ArenaOJ"><img src="assets/projArenaOJ.svg" width="33%" alt="ArenaOJ"/></a>
-<a href="https://github.com/rif-x43/Arena"><img src="assets/projArena.svg" width="33%" alt="Arena"/></a>
-<a href="https://github.com/rif-x43/AmarClass"><img src="assets/projAmarClass.svg" width="33%" alt="AmarClass"/></a>
-<a href="https://github.com/rif-x43/Mintab"><img src="assets/projMintab.svg" width="33%" alt="Mintab"/></a>
-<a href="https://github.com/rif-x43/WebCopyyy"><img src="assets/projWebCopyyy.svg" width="33%" alt="WebCopyyy"/></a>
-<a href="https://github.com/rif-x43/Blurred"><img src="assets/projBlurred.svg" width="33%" alt="Blurred"/></a>
+<a href="https://github.com/rif-x43/inferoom"><img src="assets/projInferoom.svg" width="100%" alt="Inferoom"/></a>
+<a href="https://github.com/rif-x43/ArenaOJ"><img src="assets/projArenaOJ.svg" width="32%" alt="ArenaOJ"/></a>
+<a href="https://github.com/rif-x43/Arena"><img src="assets/projArena.svg" width="32%" alt="Arena"/></a>
+<a href="https://github.com/rif-x43/AmarClass"><img src="assets/projAmarClass.svg" width="32%" alt="AmarClass"/></a>
+<a href="https://github.com/rif-x43/Mintab"><img src="assets/projMintab.svg" width="32%" alt="Mintab"/></a>
+<a href="https://github.com/rif-x43/WebCopyyy"><img src="assets/projWebCopyyy.svg" width="32%" alt="WebCopyyy"/></a>
+<a href="https://github.com/rif-x43/Blurred"><img src="assets/projBlurred.svg" width="32%" alt="Blurred"/></a>
 
-<sub><code>Hackathon Builds</code> &nbsp;·&nbsp; <a href="https://github.com/rif-x43/EcoCycle">EcoCycle</a> &nbsp;·&nbsp; ProfMate &nbsp;·&nbsp; CampusOS &nbsp;·&nbsp;</sub>
+<!-- Hackathon Builds -->
+<picture>
+<img src="assets/h-hack.svg" width="100%" alt="Hackathon builds"/>
+</picture>
+<a href="https://github.com/rif-x43/byte-guard"><img src="assets/hackByteGuard.svg" width="100%" alt="Byte Guard"/></a>
+<a href="https://github.com/ArKooSaHaa/Cha_Bagan_MU_Hackathon_Final"><img src="assets/hackChaBagan.svg" width="100%" alt="Cha Bagan Ops AI"/></a>
+<a href="https://github.com/Shaheerimam/cse-carnival-8-aibuild-hackathon"><img src="assets/hackCampusOS.svg" width="100%" alt="CampusOS"/></a>
+<a href="https://github.com/Shaheerimam/cse-carnival-8-aibuild-hackathon-final"><img src="assets/hackProfMate.svg" width="100%" alt="ProfMate"/></a>
+<a href="https://github.com/Shaheerimam/EcoCycle"><img src="assets/hackEcoCycle.svg" width="100%" alt="EcoCycle"/></a>
 
 <br/><br/>
 
