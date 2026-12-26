@@ -50,8 +50,8 @@
 </picture>
 <a href="https://github.com/rif-x43/byte-guard"><img src="assets/hackByteGuard.svg" width="100%" alt="Byte Guard"/></a>
 <a href="https://github.com/ArKooSaHaa/Cha_Bagan_MU_Hackathon_Final"><img src="assets/hackChaBagan.svg" width="100%" alt="Cha Bagan Ops AI"/></a>
-<picture><img src="assets/hackCampusOS.svg" width="100%" alt="CampusOS"/></picture>
-<picture><img src="assets/hackProfMate.svg" width="100%" alt="ProfMate"/></picture>
+<a href="https://github.com/Shaheerimam/cse-carnival-8-aibuild-hackathon"><img src="assets/hackCampusOS.svg" width="100%" alt="CampusOS"/></a>
+<a href="https://github.com/Shaheerimam/cse-carnival-8-aibuild-hackathon-final"><img src="assets/hackProfMate.svg" width="100%" alt="ProfMate"/></a>
 <a href="https://github.com/Shaheerimam/EcoCycle"><img src="assets/hackEcoCycle.svg" width="100%" alt="EcoCycle"/></a>
 
 <br/><br/>
